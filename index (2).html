@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Aniversário do Cael 🌮🍹🎉</title>
+<meta name="description" content="Hoje, a partir das 20h, no Rumba Bar. Rodízio mexicano por R$ 69,90 e drink em dobro! Bora comemorar?">
+<meta name="theme-color" content="#3b0a12">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Aniversário do Cael 🌮🍹🎉">
+<meta property="og:description" content="Hoje, a partir das 20h, no Rumba Bar. Rodízio mexicano por R$ 69,90 e drink em dobro! Confirma aí.">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Aniversário do Cael 🌮🍹🎉">
+<meta name="twitter:description" content="Hoje, a partir das 20h, no Rumba Bar. Rodízio mexicano e drink em dobro!">
+<style>
+:root{
+  --vinho:#3b0a12;
+  --vinho-2:#2a070d;
+  --vinho-3:#52121c;
+  --amarelo:#facc15;
+  --branco:#fffaf0;
+  --lima:#a3e635;
+  --pimenta:#ef4444;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{
+  min-height:100vh;
+  background:
+    radial-gradient(circle at 50% -10%, #6b1624 0%, transparent 55%),
+    var(--vinho);
+  color:var(--branco);
+  font-family:"Trebuchet MS","Segoe UI",system-ui,sans-serif;
+  line-height:1.5;
+  padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0);
+  overflow-x:hidden;
+}
+/* Faixa de bandeirinhas (papel picado) */
+.papel{
+  height:34px;
+  background:
+    conic-gradient(from 225deg at 50% 0, transparent 0 90deg, var(--amarelo) 0 135deg, transparent 0) 0 0/36px 34px,
+    transparent;
+  -webkit-mask:linear-gradient(#000,#000);
+  position:relative;
+}
+.papel::before,.papel::after{
+  content:"";position:absolute;inset:0;
+  background:
+    conic-gradient(from 225deg at 50% 0, var(--pimenta) 0 90deg, transparent 0) 0 0/72px 34px,
+    conic-gradient(from 225deg at 50% 0, var(--lima) 0 90deg, transparent 0) 36px 0/72px 34px;
+  clip-path:polygon(0 0,100% 0,100% 100%,0 100%);
+}
+.papel::after{
+  background:conic-gradient(from 225deg at 50% 0, var(--amarelo) 0 90deg, transparent 0) 18px 0/72px 34px;
+  opacity:.0;
+}
+main{max-width:480px;margin:0 auto;padding:28px 20px 56px}
+.topo{text-align:center;margin-bottom:28px}
+.selo{
+  display:inline-block;
+  background:var(--amarelo);color:var(--vinho);
+  font-weight:800;font-size:.95rem;
+  padding:6px 16px;border-radius:999px;
+  transform:rotate(-3deg);
+  box-shadow:3px 3px 0 var(--pimenta);
+  margin-bottom:18px;
+}
+h1{
+  font-family:Impact,"Arial Black","Haettenschweiler",sans-serif;
+  font-weight:900;
+  font-size:clamp(2.6rem,13vw,3.8rem);
+  line-height:.98;
+  letter-spacing:.01em;
+  color:var(--amarelo);
+  text-shadow:3px 3px 0 var(--pimenta);
+  text-wrap:balance;
+}
+.emojis{font-size:2.1rem;letter-spacing:.35em;margin-top:12px;animation:balanca 2.4s ease-in-out infinite}
+@keyframes balanca{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg)}}
+
+.info{
+  background:var(--vinho-2);
+  border:2px dashed var(--amarelo);
+  border-radius:20px;
+  padding:20px;
+  margin-bottom:22px;
+}
+.linha{display:flex;gap:14px;align-items:flex-start}
+.linha + .linha{margin-top:16px;padding-top:16px;border-top:1px dashed rgba(250,204,21,.35)}
+.linha .ico{font-size:1.7rem;line-height:1}
+.linha strong{display:block;color:var(--amarelo);font-size:1.15rem}
+.linha span{color:var(--branco);opacity:.92;font-size:.98rem}
+
+.btn{
+  display:block;width:100%;
+  border:0;border-radius:16px;
+  font:inherit;font-weight:800;font-size:1.1rem;
+  padding:16px 18px;
+  text-align:center;text-decoration:none;
+  cursor:pointer;
+  -webkit-tap-highlight-color:transparent;
+  touch-action:manipulation;
+  transition:transform .12s ease, box-shadow .12s ease;
+}
+.btn:focus-visible{outline:3px solid var(--lima);outline-offset:3px}
+.btn:active{transform:translateY(2px)}
+.mapa{background:var(--branco);color:var(--vinho);box-shadow:0 4px 0 #d6cdb8;margin-bottom:34px}
+
+h2{
+  font-family:Impact,"Arial Black",sans-serif;
+  font-weight:900;font-size:1.7rem;color:var(--branco);
+  margin-bottom:14px;text-align:center;
+}
+.cards{display:grid;gap:14px;margin-bottom:30px}
+.card{border-radius:20px;padding:18px;position:relative}
+.card h3{font-size:1.25rem;margin-bottom:6px}
+.card p{font-size:.97rem}
+.preco{
+  display:inline-block;margin:4px 0 10px;
+  background:var(--vinho);color:var(--amarelo);
+  font-family:Impact,"Arial Black",sans-serif;font-size:1.9rem;
+  padding:2px 14px;border-radius:12px;transform:rotate(-2deg);
+}
+.rodizio{background:var(--amarelo);color:var(--vinho)}
+.rodizio .itens{font-weight:700}
+.rodizio small{display:block;margin-top:8px;font-weight:600;opacity:.85}
+.drink{background:var(--lima);color:#1b2a05}
+.drink h3{font-family:Impact,"Arial Black",sans-serif;font-size:1.7rem;font-weight:900}
+.aviso{
+  background:var(--vinho-3);
+  border:2px solid var(--pimenta);
+  color:var(--branco);
+}
+.aviso h3{color:var(--pimenta)}
+
+.confirma{text-align:center}
+.confirma .sub{opacity:.85;margin-bottom:16px;font-size:.98rem}
+.dentro{
+  background:linear-gradient(135deg,var(--amarelo),var(--lima));
+  color:var(--vinho);
+  font-size:1.3rem;padding:20px 18px;
+  box-shadow:0 5px 0 #8a6f00, 0 0 28px rgba(250,204,21,.45);
+  animation:pulsa 1.8s ease-in-out infinite;
+}
+@keyframes pulsa{0%,100%{transform:scale(1)}50%{transform:scale(1.035)}}
+.arena{
+  position:relative;
+  height:150px;
+  margin-top:18px;
+  border-radius:16px;
+}
+.nao{
+  position:absolute;left:50%;top:50%;
+  transform:translate(-50%,-50%);
+  width:auto;
+  background:transparent;color:rgba(255,250,240,.7);
+  border:1px solid rgba(255,250,240,.3);
+  font-weight:600;font-size:.92rem;
+  padding:10px 16px;
+  white-space:nowrap;
+  transition:left .25s ease, top .25s ease, transform .25s ease;
+  touch-action:manipulation;
+}
+.fala{
+  min-height:1.6em;margin-top:8px;
+  color:var(--amarelo);font-weight:700;font-size:1rem;
+}
+footer{text-align:center;opacity:.6;font-size:.85rem;margin-top:30px}
+
+#confete{position:fixed;inset:0;pointer-events:none;z-index:50}
+
+@media (prefers-reduced-motion:reduce){
+  .emojis,.dentro{animation:none}
+  .nao{transition:none}
+}
+</style>
+</head>
+<body>
+<canvas id="confete" aria-hidden="true"></canvas>
+<div class="papel" aria-hidden="true"></div>
+
+<main>
+  <header class="topo">
+    <span class="selo">Você está convidado(a)!</span>
+    <h1>Aniversário do Cael 🌮🍹🎉</h1>
+    <div class="emojis" aria-hidden="true">🌶️🪅🌵</div>
+  </header>
+
+  <section class="info" aria-label="Detalhes do evento">
+    <div class="linha">
+      <div class="ico" aria-hidden="true">🕗</div>
+      <div><strong>Hoje, a partir das 20h</strong><span>Chega com fome e com sede.</span></div>
+    </div>
+    <div class="linha">
+      <div class="ico" aria-hidden="true">📍</div>
+      <div><strong>Rumba Bar</strong><span>R. Prof. Mario Roxo, 248 - Alto da Boa Vista, Ribeirão Preto</span></div>
+    </div>
+  </section>
+
+  <a class="btn mapa" id="btn-mapa" href="https://google.com" target="_blank" rel="noopener">Como chegar (Google Maps)</a>
+
+  <section aria-label="Destaques da noite">
+    <h2>Destaques da noite</h2>
+    <div class="cards">
+      <article class="card rodizio">
+        <h3>🌮 Rodízio Mexicano</h3>
+        <div class="preco">R$ 69,90/pessoa</div>
+        <p class="itens">Tacos, burritos, quesadillas, enchiladas, fajitas, nachos, potato skins, empanadas, chilli papas, guacamole, sour cream e pico de gallo.</p>
+        <small>Além de opções à la carte.</small>
+      </article>
+      <article class="card drink">
+        <h3>🍹 Drink em dobro!</h3>
+        <p>Promoção de hoje. Pede um, leva dois.</p>
+      </article>
+      <article class="card aviso">
+        <h3>⚠️ Letrinhas miúdas do cardápio</h3>
+        <p>Saboreie tudo à vontade (lembrando que o bar cobra R$ 4,90 por unidade não consumida, então bora comer sem desperdício!)</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="confirma" aria-label="Confirmação de presença">
+    <h2>E aí, vem?</h2>
+    <p class="sub">Confirma pelo WhatsApp pra gente separar a mesa.</p>
+    <button class="btn dentro" id="btn-sim" type="button">Tô dentro! 🌮🍹</button>
+
+    <div class="arena" id="arena">
+      <button class="btn nao" id="btn-nao" type="button">Não vou conseguir 😢</button>
+    </div>
+    <p class="fala" id="fala" aria-live="polite"></p>
+  </section>
+
+  <footer>Feito com 🌶️ para o aniversário do Cael</footer>
+</main>
+
+<script>
+/* ===== CONFIGURAÇÃO =====
+   Troque pelo número com código do país + DDD + número, só dígitos.
+   Exemplo: 5516999999999 */
+var WHATSAPP_NUMBER = "55DDDNUMERO";
+var MAPS_URL = "https://google.com"; /* troque pelo link real do Google Maps quando quiser */
+
+var MSG_SIM = "Fala%20Cael!%20T%C3%B4%20confirmado(a)%20hoje%20no%20Rumba%20Bar%20pro%20seu%20anivers%C3%A1rio!";
+var MSG_NAO = "Putz%20Cael,%20n%C3%A3o%20vou%20conseguir%20ir%20hoje%20no%20Rumba%20Bar,%20mas%20feliz%20anivers%C3%A1rio!";
+
+function waLink(msg){ return "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + msg; }
+document.getElementById("btn-mapa").href = MAPS_URL;
+
+/* ===== CONFETE ===== */
+var canvas = document.getElementById("confete");
+var ctx = canvas.getContext("2d");
+var pecas = [], rodando = false;
+var cores = ["#facc15","#a3e635","#ef4444","#fffaf0","#f97316"];
+
+function ajusta(){
+  var d = window.devicePixelRatio || 1;
+  canvas.width = innerWidth * d; canvas.height = innerHeight * d;
+  ctx.setTransform(d,0,0,d,0,0);
+}
+addEventListener("resize", ajusta); ajusta();
+
+function confete(){
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  for (var i = 0; i < 160; i++){
+    pecas.push({
+      x: innerWidth/2, y: innerHeight*0.7,
+      vx: (Math.random()-0.5)*16, vy: -Math.random()*16-6,
+      w: 6+Math.random()*6, h: 8+Math.random()*8,
+      r: Math.random()*6, vr: (Math.random()-0.5)*0.4,
+      c: cores[(Math.random()*cores.length)|0], vida: 150+Math.random()*60
+    });
+  }
+  if (!rodando){ rodando = true; requestAnimationFrame(quadro); }
+}
+function quadro(){
+  ctx.clearRect(0,0,innerWidth,innerHeight);
+  pecas = pecas.filter(function(p){ return p.vida > 0 && p.y < innerHeight + 30; });
+  pecas.forEach(function(p){
+    p.vy += 0.35; p.vx *= 0.99; p.x += p.vx; p.y += p.vy; p.r += p.vr; p.vida--;
+    ctx.save(); ctx.translate(p.x,p.y); ctx.rotate(p.r);
+    ctx.fillStyle = p.c; ctx.fillRect(-p.w/2,-p.h/2,p.w,p.h); ctx.restore();
+  });
+  if (pecas.length){ requestAnimationFrame(quadro); }
+  else { rodando = false; ctx.clearRect(0,0,innerWidth,innerHeight); }
+}
+
+/* ===== BOTÃO "TÔ DENTRO" ===== */
+document.getElementById("btn-sim").addEventListener("click", function(){
+  confete();
+  setTimeout(function(){ location.href = waLink(MSG_SIM); }, 1400);
+});
+
+/* ===== BOTÃO QUE FOGE ===== */
+var nao = document.getElementById("btn-nao");
+var arena = document.getElementById("arena");
+var fala = document.getElementById("fala");
+var fugas = 0, MAX_FUGAS = 3;
+var frases = [
+  "Tem certeza? Tem drink em dobro!",
+  "E o rodízio a R$ 69,90?",
+  "Última chance de repensar..."
+];
+var ultimoToque = 0;
+
+function foge(e){
+  if (fugas >= MAX_FUGAS) return; /* 4ª tentativa: libera o clique */
+  e.preventDefault();
+  var agora = Date.now();
+  if (agora - ultimoToque < 350) return; /* evita contar touchstart + click como 2 tentativas */
+  ultimoToque = agora;
+
+  fala.textContent = frases[fugas];
+  fugas++;
+
+  var aw = arena.clientWidth, ah = arena.clientHeight;
+  var bw = nao.offsetWidth, bh = nao.offsetHeight;
+  var x = bw/2 + Math.random()*Math.max(0, aw - bw);
+  var y = bh/2 + Math.random()*Math.max(0, ah - bh);
+  nao.style.left = x + "px";
+  nao.style.top = y + "px";
+
+  if (fugas === MAX_FUGAS){ nao.textContent = "Tá bom, pode clicar 😢"; }
+}
+nao.addEventListener("touchstart", foge, {passive:false});
+nao.addEventListener("mouseenter", function(e){ if (!matchMedia("(pointer: coarse)").matches) foge(e); });
+nao.addEventListener("click", function(e){
+  if (fugas < MAX_FUGAS){ foge(e); return; }
+  location.href = waLink(MSG_NAO);
+});
+</script>
+</body>
+</html>
